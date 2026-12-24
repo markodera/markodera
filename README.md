@@ -10,7 +10,7 @@ I design and ship production systems end-to-end — multi-tenant auth platforms,
 
 ## Featured Work
 
-### [HVT](https://github.com/markodera/hvt) — Creator *(Open Source · Apache-2.0)*
+### [HVT](https://github.com/markodera/hvt) — Creator & Full-Stack Developer *(Open Source · Apache-2.0)*
 Self-hostable multi-tenant identity & access platform (Auth0/Clerk alternative) with strict **Control Plane vs. Runtime Plane** separation.
 - **Live:** [hvts.app](https://hvts.app) · **Docs:** [docs.hvts.app](https://docs.hvts.app) · **Packages:** `@hvt/sdk`, `@hvt/cli`, 5-tool MCP server
 - **Highlights:** 26 models & 99 API routes · RS256 JWT / JWKS zero-DB authorization · WebAuthn/FIDO2 passkeys, TOTP 2FA, magic links, 6 OAuth providers · ACID transactional outbox & SSRF-hardened HMAC webhooks · live-environment locks
@@ -27,7 +27,7 @@ Production ordering & catering backend for a UK food brand (cooked foods, grocer
 - **Highlights:** Modern ASGI architecture with PostgreSQL-backed task queue (zero Redis dependency), S3-compatible object storage, custom admin dashboard, and generated OpenAPI 3 contract
 - **Stack:** Django 5.2 LTS · DRF 3.15 · PostgreSQL 17 · `uv` · ASGI (Uvicorn / Granian) · Procrastinate · MinIO / AWS S3 · Django Unfold · `drf-spectacular`
 
-### IntelliMerge / Bill-AM — Developer *(Client Project)*
+### IntelliMerge / Bill-AM — Full-Stack Developer *(Client Project)*
 WhatsApp bot letting small businesses generate branded PDF invoices and track payments through natural-language chat.
 - **Highlights:** Meta WhatsApp Cloud API + Gemini request parsing with deterministic Python calculations (never delegating totals to the LLM) · Deployed via Docker Compose + Nginx + GitHub Actions
 - **Stack:** FastAPI · PostgreSQL · Redis · React · TypeScript · Docker · Meta WhatsApp Cloud API · Gemini
@@ -39,6 +39,13 @@ Mobile-first custom-domain business email platform with inbound webhook signatur
 ### Codeplay 72 — Platform Developer & Workshop Team Member
 Helped build the educational web platform and customized Scratch/TurboWarp-based visual coding editor, and help run in-person coding and AI workshops for children and new builders.
 - **Stack:** Next.js 15 · React 19 · TypeScript · Tailwind CSS · Framer Motion · TurboWarp / Scratch GUI
+
+---
+
+## Competitions & Recognition
+
+- **Ready Player 50 (2023)** — Winner, Harvard CS50 × Lakera.ai international prompt-injection & AI security competition
+- **CS50 Puzzle Day (2024)** — International team collaborator, Harvard CS50 annual logic puzzle event
 
 ---
 
