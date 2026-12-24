@@ -3,7 +3,7 @@
 **Full-stack developer (Django · FastAPI · React / Next.js)** based in Nigeria (UTC+1).
 I design and ship production systems end-to-end — multi-tenant auth platforms, marketplace escrow & payments, and WhatsApp/AI automation tools.
 
-> **Open to remote contract, junior, or full-stack/backend roles** (UTC±3 overlap friendly).
+> **Open to remote contract, part-time, or full-time backend/full-stack roles** (UTC±3 overlap friendly).
 > Reach out: **[oderamark120@gmail.com](mailto:oderamark120@gmail.com)** · [LinkedIn](https://linkedin.com/in/markodera) · [X](https://x.com/the_guy777)
 
 ---
