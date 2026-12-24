@@ -1,4 +1,4 @@
-# Hi, I'm Mark Odera 👋
+# Hi, I'm Mark Odera
 
 **Full-stack developer (Django · FastAPI · React / Next.js)** based in Nigeria (UTC+1).
 I design and ship production systems end-to-end: multi-tenant auth platforms, marketplace escrow & payments, and WhatsApp/AI automation tools.
