@@ -1,32 +1,54 @@
-## Hi there 👋
+# Hi, I'm Mark Odera 👋
 
-Here’s a little bit about me:
+**Full-stack developer (Django · FastAPI · React / Next.js)** based in Nigeria (UTC+1).
+I design and ship production systems end-to-end — multi-tenant auth platforms, marketplace escrow & payments, and WhatsApp/AI automation tools.
 
-- 👯 I’m looking to collaborate on open-source backend projects or anything related to social impact through tech.
-- 🤔 I’m looking for help with scaling and optimizing web applications, and strategies for launching a startup as a student.
-- 💬 Ask me about **Django**, **APIs**, **backend systems**, or how to build platforms that actually solve local problems.
-- 📫 How to reach me: [oderamark120@gmail.com](mailto:oderamark120@gmail.com) or [LinkedIn](https://linkedin.com/in/markodera)
-- 😄 Pronouns: He/Him
-  
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=flat-square&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mark__odera) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/markodera) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/the_guy777) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:oderamark120@gmail.com) 
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=markodera&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=markodera&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=markodera&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=markodera&theme=holi&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=markodera&limit=5&theme=dark&combine_all_yearly_contributions=true)
+> **Open to remote contract, junior, or full-stack/backend roles** (UTC±3 overlap friendly).
+> Reach out: **[oderamark120@gmail.com](mailto:oderamark120@gmail.com)** · [LinkedIn](https://linkedin.com/in/markodera) · [X](https://x.com/the_guy777)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=markodera&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured Work
+
+### [HVT](https://github.com/markodera/hvt) — Creator *(Open Source · Apache-2.0)*
+Self-hostable multi-tenant identity & access platform (Auth0/Clerk alternative) with strict **Control Plane vs. Runtime Plane** separation.
+- **Live:** [hvts.app](https://hvts.app) · **Docs:** [docs.hvts.app](https://docs.hvts.app) · **Packages:** `@hvt/sdk`, `@hvt/cli`, 5-tool MCP server
+- **Highlights:** 26 models & 99 API routes · RS256 JWT / JWKS zero-DB authorization · WebAuthn/FIDO2 passkeys, TOTP 2FA, magic links, 6 OAuth providers · ACID transactional outbox & SSRF-hardened HMAC webhooks · live-environment locks
+- **Stack:** Django 5 / DRF · PostgreSQL · Redis · React · TypeScript · Vite · Docker · Caddy
+
+### [Shopping Angel](https://shoppingangel.app) — Founder & Full-Stack Developer
+Trust-native social commerce platform for Nigeria & Africa: social feed, in-chat negotiation, escrow buyer protection, and merchant storefronts.
+- **Staging:** [staging.shoppingangel.app](https://staging.shoppingangel.app)
+- **Highlights:** Dual escrow pipelines (7-day standard hold + Day-8 auto-release; 45-min dispatch / 60-min dispute window for food & perishables) · Dual payment rails (Paystack + Lenco dynamic virtual accounts / NIP payouts) with HMAC webhook verification, idempotency keys & `select_for_update` locking · NIBSS fuzzy bank-name matching + 3-stage Seller Trust Ladder · 10 Django apps, 66 migrations, 400+ backend tests, 40 frontend tests
+- **Stack:** Django 4 / DRF · PostgreSQL · Celery · Redis · Next.js 16 · TypeScript · TanStack Query · Cloudinary · Nginx · GitHub Actions
+
+### IntelliMerge / Bill-AM — Developer *(Client Project)*
+WhatsApp bot letting small businesses generate branded PDF invoices and track payments through natural-language chat.
+- **Highlights:** Meta WhatsApp Cloud API + Gemini request parsing with deterministic Python calculations (never delegating totals to the LLM) · Deployed via Docker Compose + Nginx + GitHub Actions
+- **Stack:** FastAPI · PostgreSQL · Redis · React · TypeScript · Docker · Meta WhatsApp Cloud API · Gemini
+
+### Community
+- **Codeplay 72** — Team member helping run in-person coding and AI workshops for children and new builders.
+
+---
+
+## Core Stack
+
+**Backend:** Python · Django · Django REST Framework · FastAPI
+**Frontend:** TypeScript · React · Next.js · Vite · TanStack Query
+**Data & Infra:** PostgreSQL · Redis · Celery · Docker · Nginx · Caddy · GitHub Actions · Vercel
+**Payments & Auth:** Paystack · Lenco BaaS · WebAuthn/FIDO2 · RS256 JWT / JWKS · OAuth · TOTP
+**Other:** Meta WhatsApp Cloud API · MCP Servers · PDF Generation · Web Push PWA · Unit Testing
+
+---
+
+## Writing & Links
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:oderamark120@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/markodera)
+[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://hashnode.com/@markodera)
+[![DEV.to](https://img.shields.io/badge/DEV.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/markodera)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/the_guy777)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=markodera&theme=dark&hide_border=true&count_private=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=markodera&theme=dark&hide_border=true&layout=compact&count_private=false)
