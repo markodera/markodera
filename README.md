@@ -1,22 +1,22 @@
 # Hi, I'm Mark Odera 👋
 
 **Full-stack developer (Django · FastAPI · React / Next.js)** based in Nigeria (UTC+1).
-I design and ship production systems end-to-end — multi-tenant auth platforms, marketplace escrow & payments, and WhatsApp/AI automation tools.
+I design and ship production systems end-to-end: multi-tenant auth platforms, marketplace escrow & payments, and WhatsApp/AI automation tools.
 
 > **Open to remote contract, part-time, or full-time backend/full-stack roles** (UTC±3 overlap friendly).
-> Reach out: **[oderamark120@gmail.com](mailto:oderamark120@gmail.com)** · [LinkedIn](https://linkedin.com/in/markodera) · [X](https://x.com/the_guy777)
+> Reach out: **[oderamark120@gmail.com](mailto:oderamark120@gmail.com)** · [X](https://x.com/mark__odera)
 
 ---
 
 ## Featured Work
 
-### [HVT](https://github.com/markodera/hvt) — Creator *(Open Source · Apache-2.0)*
+### [HVT](https://github.com/markodera/hvt) Creator *(Open Source · Apache-2.0)*
 Self-hostable multi-tenant identity & access platform (Auth0/Clerk alternative) with strict **Control Plane vs. Runtime Plane** separation.
 - **Live:** [hvts.app](https://hvts.app) · **Docs:** [docs.hvts.app](https://docs.hvts.app) · **Packages:** `@hvt/sdk`, `@hvt/cli`, 5-tool MCP server
 - **Highlights:** 26 models & 99 API routes · RS256 JWT / JWKS zero-DB authorization · WebAuthn/FIDO2 passkeys, TOTP 2FA, magic links, 6 OAuth providers · ACID transactional outbox & SSRF-hardened HMAC webhooks · live-environment locks
 - **Stack:** Django 5 / DRF · PostgreSQL · Redis · React · TypeScript · Vite · Docker · Caddy
 
-### [Shopping Angel](https://shoppingangel.app) — Founder & Full-Stack Developer
+### [Shopping Angel](https://shoppingangel.app) Founder & Full-Stack Developer
 Trust-native social commerce platform for Nigeria & Africa: social feed, in-chat negotiation, escrow buyer protection, and merchant storefronts.
 - **Staging:** [staging.shoppingangel.app](https://staging.shoppingangel.app)
 - **Highlights:** Dual escrow pipelines (7-day standard hold + Day-8 auto-release; 45-min dispatch / 60-min dispute window for food & perishables) · Dual payment rails (Paystack + Lenco dynamic virtual accounts / NIP payouts) with HMAC webhook verification, idempotency keys & `select_for_update` locking · NIBSS fuzzy bank-name matching + 3-stage Seller Trust Ladder · 10 Django apps, 66 migrations, 400+ backend tests, 40 frontend tests
