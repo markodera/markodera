@@ -28,7 +28,7 @@ WhatsApp bot letting small businesses generate branded PDF invoices and track pa
 - **Stack:** FastAPI · PostgreSQL · Redis · React · TypeScript · Docker · Meta WhatsApp Cloud API · Gemini
 
 ### Community
-- **Codeplay 72** — Team member helping run in-person coding and AI workshops for children and new builders.
+- **Codeplay 72** Team member helping run in-person coding and AI workshops for children and new builders.
 
 ---
 
